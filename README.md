@@ -17,8 +17,3 @@ Hoje estudo e trabalho no Instituto Nacional de Telecomunicaçôes (INATEL) , so
    </p>
    
    ---
-   ### 📊 Estatísticas
-
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=rafamagsINTL&theme=shades-of-purple)](https://github.com/anuraghazra/github-readme-stats)
-
-##
