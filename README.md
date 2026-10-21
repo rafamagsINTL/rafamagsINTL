@@ -2,7 +2,7 @@
 
 **`👩🏻‍💻 Engenheiro de Computação`**
 
-Hoje estudo e trabalho no Instituto Nacional de Telecomunicaçôes (INATEL) , sou um entusiasta de eletrônica e utilizo o github como portfolio e registro de projetos pessoais.
+Hoje estudo e trabalho no Instituto Nacional de Telecomunicaçôes (INATEL), utilizo o github como portfolio e registro de projetos pessoais.
 
 <p align="left">
       <a href="https://github.com/rafamagsINTL?tab=followers">
