@@ -31,9 +31,9 @@ Na **[magaRAW](https://rafamagsintl.github.io)**, meu estúdio de soluções, tr
 ### ✦ Soluções magaRAW
 
 <p align="center">
-  <a href="https://rafamagsintl.github.io/orbita.html"><img src="./assets/sol-orbita.svg" width="49%" alt="Órbita: arquivos sempre iguais no Google Drive, no Linux e no Windows. Em uso."></a>
-  <a href="https://rafamagsintl.github.io/nauticobot.html"><img src="./assets/sol-nauticobot.svg" width="49%" alt="NáuticoBot: lê grupos de promoção do Telegram e avisa quando um produto chega ao menor preço. Em uso."></a>
-  <a href="https://rafamagsintl.github.io/lance-a-lance.html"><img src="./assets/sol-lancealance.svg" width="49%" alt="Lance a Lance: analisa suas partidas do Chess.com com o Stockfish rodando no próprio navegador. Em uso."></a>
+  <a href="https://rafamagsintl.github.io/orbita.html"><img src="./assets/sol-orbita.svg" width="49%" alt="Órbita: arquivos sempre iguais no Google Drive, no Linux e no Windows. Em teste."></a>
+  <a href="https://rafamagsintl.github.io/nauticobot.html"><img src="./assets/sol-nauticobot.svg" width="49%" alt="NáuticoBot: lê grupos de promoção do Telegram e avisa quando um produto chega ao menor preço. Em teste."></a>
+  <a href="https://rafamagsintl.github.io/lance-a-lance.html"><img src="./assets/sol-lancealance.svg" width="49%" alt="Lance a Lance: analisa suas partidas do Chess.com com o Stockfish rodando no próprio navegador. Em teste."></a>
 </p>
 
 ### ✦ Estudos
