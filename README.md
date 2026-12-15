@@ -38,14 +38,4 @@ Na **[magaRAW](https://rafamagsintl.github.io)** eu construo pequenas ferramenta
   <a href="https://rafamagsintl.github.io/lance-a-lance.html"><img src="./assets/sol-lancealance.svg" width="49%" alt="Lance a Lance: analisa suas partidas do Chess.com com o Stockfish rodando no próprio navegador. Em teste."></a>
 </p>
 
-### ✦ Estudos
-
-| Repositório | Sobre |
-| --- | --- |
-| [**C11-Data_Science**](https://github.com/rafamagsINTL/C11-Data_Science) | Aprendizado de Python, em Jupyter Notebooks |
-| [**cpp-codes**](https://github.com/rafamagsINTL/cpp-codes) | Algoritmos e Estruturas de Dados I, II e III em C++ |
-| [**java-codes**](https://github.com/rafamagsINTL/java-codes) | Programação orientada a objetos com Java |
-| [**ProjetoLabBD**](https://github.com/rafamagsINTL/ProjetoLabBD) | Projeto do laboratório de banco de dados |
-| [**html-css**](https://github.com/rafamagsINTL/html-css) | Estudos de HTML e CSS |
-
 <a href="https://rafamagsintl.github.io"><img src="./assets/footer.svg" width="100%" alt="magaRAW"></a>
