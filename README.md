@@ -12,10 +12,6 @@ Estudante de **Engenharia de Computação** no **Inatel**, onde também trabalho
 
 Na **[magaRAW](https://rafamagsintl.github.io)**, meu estúdio de soluções, transformo problemas do dia a dia em ferramentas simples, bem acabadas e que trabalham sozinhas.
 
-### ✦ Soluções
-
-<a href="https://rafamagsintl.github.io/orbita.html"><img src="./assets/orbita.svg" width="100%" alt="Órbita: arquivos sempre iguais no Google Drive, no Linux e no Windows. Em uso."></a>
-
 ### ✦ Tecnologias
 
 <p>
@@ -28,6 +24,14 @@ Na **[magaRAW](https://rafamagsintl.github.io)**, meu estúdio de soluções, tr
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1a1226?style=for-the-badge&logo=javascript&logoColor=c4b5fd">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-1a1226?style=for-the-badge&logo=linux&logoColor=ffa45c">
   <img alt="Git" src="https://img.shields.io/badge/Git-1a1226?style=for-the-badge&logo=git&logoColor=c4b5fd">
+  <img alt="Telegram" src="https://img.shields.io/badge/Telegram-1a1226?style=for-the-badge&logo=telegram&logoColor=ffa45c">
+</p>
+
+### ✦ Soluções magaRAW
+
+<p>
+  <a href="https://rafamagsintl.github.io/orbita.html"><img src="./assets/sol-orbita.svg" width="49%" alt="Órbita: arquivos sempre iguais no Google Drive, no Linux e no Windows. Em uso."></a>
+  <a href="https://rafamagsintl.github.io/nauticobot.html"><img src="./assets/sol-nauticobot.svg" width="49%" alt="NáuticoBot: lê grupos de promoção do Telegram e avisa quando um produto chega ao menor preço. Em uso."></a>
 </p>
 
 ### ✦ Estudos
