@@ -44,4 +44,8 @@ Na **[magaRAW](https://rafamagsintl.github.io)**, meu estúdio de soluções, tr
 | [**ProjetoLabBD**](https://github.com/rafamagsINTL/ProjetoLabBD) | Projeto do laboratório de banco de dados |
 | [**html-css**](https://github.com/rafamagsINTL/html-css) | Estudos de HTML e CSS |
 
+### ✦ Atividade
+
+<img src="./assets/activity.svg" width="100%" alt="Gráfico de contribuições no GitHub, no visual magaRAW.">
+
 <a href="https://rafamagsintl.github.io"><img src="./assets/footer.svg" width="100%" alt="magaRAW"></a>
