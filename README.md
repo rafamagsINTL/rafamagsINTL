@@ -1,15 +1,43 @@
-# Bem Vindo ao meu perfil! 👋
+<a href="https://rafamagsintl.github.io"><img src="./assets/header.svg" width="100%" alt="Rafael Magalhães · magaRAW · Do bruto ao refinado."></a>
 
-**`👩🏻‍💻 Engenheiro de Computação`**
+<p align="center">
+  <a href="https://rafamagsintl.github.io"><img alt="Site magaRAW" src="https://img.shields.io/badge/magaRAW-rafamagsintl.github.io-ff7a1a?style=for-the-badge&labelColor=4c1d95"></a>
+  <a href="https://www.linkedin.com/in/rafa-magalhães-57591b34a" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-8b5cf6?style=for-the-badge"></a>
+  <a href="https://github.com/rafamagsINTL?tab=followers"><img alt="Seguidores" src="https://img.shields.io/github/followers/rafamagsINTL?style=for-the-badge&logo=github&label=Seguidores&labelColor=1a1226&color=8b5cf6"></a>
+</p>
 
-Hoje estudo e trabalho no Instituto Nacional de Telecomunicaçôes (INATEL), utilizo o github como portfolio e registro de projetos pessoais.
+### ✦ Sobre mim
 
-<p align="left">
-      <a href="https://github.com/rafamagsINTL?tab=followers">
-         <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.demolab.com/github/followers/rafamagsINTL?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
-      <a href="https://github.com/rafamagsINTL?tab=repositories&sort=stargazers">
-         <img alt="total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/rafamagsINTL?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/></a>
-      <a href="https://www.linkedin.com/in/rafa-magalhães-57591b34a" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-   </p>
-   
-   ---
+Estudante de **Engenharia de Computação** no **Inatel**, onde também trabalho. Uso o GitHub como portfólio e registro dos meus projetos.
+
+Na **[magaRAW](https://rafamagsintl.github.io)**, meu estúdio de soluções, transformo problemas do dia a dia em ferramentas simples, bem acabadas e que trabalham sozinhas.
+
+### ✦ Soluções
+
+<a href="https://rafamagsintl.github.io/orbita.html"><img src="./assets/orbita.svg" width="100%" alt="Órbita: arquivos sempre iguais no Google Drive, no Linux e no Windows. Em uso."></a>
+
+### ✦ Tecnologias
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-1a1226?style=for-the-badge&logo=python&logoColor=c4b5fd">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-1a1226?style=for-the-badge&logo=jupyter&logoColor=ffa45c">
+  <img alt="Java" src="https://img.shields.io/badge/Java-1a1226?style=for-the-badge&logo=openjdk&logoColor=c4b5fd">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-1a1226?style=for-the-badge&logo=cplusplus&logoColor=ffa45c">
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-1a1226?style=for-the-badge&logo=html5&logoColor=c4b5fd">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-1a1226?style=for-the-badge&logo=css&logoColor=ffa45c">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1a1226?style=for-the-badge&logo=javascript&logoColor=c4b5fd">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-1a1226?style=for-the-badge&logo=linux&logoColor=ffa45c">
+  <img alt="Git" src="https://img.shields.io/badge/Git-1a1226?style=for-the-badge&logo=git&logoColor=c4b5fd">
+</p>
+
+### ✦ Estudos
+
+| Repositório | Sobre |
+| --- | --- |
+| [**C11-Data_Science**](https://github.com/rafamagsINTL/C11-Data_Science) | Aprendizado de Python, em Jupyter Notebooks |
+| [**cpp-codes**](https://github.com/rafamagsINTL/cpp-codes) | Algoritmos e Estruturas de Dados I, II e III em C++ |
+| [**java-codes**](https://github.com/rafamagsINTL/java-codes) | Programação orientada a objetos com Java |
+| [**ProjetoLabBD**](https://github.com/rafamagsINTL/ProjetoLabBD) | Projeto do laboratório de banco de dados |
+| [**html-css**](https://github.com/rafamagsINTL/html-css) | Estudos de HTML e CSS |
+
+<a href="https://rafamagsintl.github.io"><img src="./assets/footer.svg" width="100%" alt="magaRAW"></a>
