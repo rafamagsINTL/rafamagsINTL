@@ -1,7 +1,7 @@
 <a href="https://rafamagsintl.github.io"><img src="./assets/header.svg" width="100%" alt="Rafael Magalhães · magaRAW · Do bruto ao refinado."></a>
 
 <p align="center">
-  <a href="https://rafamagsintl.github.io"><img alt="Site magaRAW" src="https://img.shields.io/badge/magaRAW-rafamagsintl.github.io-ff7a1a?style=for-the-badge&labelColor=4c1d95"></a>
+  <a href="https://rafamagsintl.github.io"><img alt="Site magaRAW" src="https://img.shields.io/badge/Site%20magaRAW-ff7a1a?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/rafa-magalhães-57591b34a" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-8b5cf6?style=for-the-badge"></a>
   <a href="https://github.com/rafamagsINTL?tab=followers"><img alt="Seguidores" src="https://img.shields.io/github/followers/rafamagsINTL?style=for-the-badge&logo=github&label=Seguidores&labelColor=1a1226&color=8b5cf6"></a>
 </p>
