@@ -6,17 +6,14 @@
 text{font-family:SG,"Segoe UI",system-ui,sans-serif}
 .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-out infinite}
 @keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
-.line{stroke-dasharray:400;stroke-dashoffset:0;animation:draw 5s cubic-bezier(.2,.7,.2,1) infinite}
-@keyframes draw{0%{stroke-dashoffset:400}50%,100%{stroke-dashoffset:0}}
-.area{animation:fade 5s ease-in-out infinite}
-@keyframes fade{0%,20%{opacity:0}55%,100%{opacity:1}}
+.move{stroke-dasharray:90;stroke-dashoffset:0;animation:draw 4s cubic-bezier(.2,.7,.2,1) infinite}
+@keyframes draw{0%{stroke-dashoffset:90}50%,100%{stroke-dashoffset:0}}
 </style>
 <clipPath id="clip"><rect width="600" height="340" rx="24"/></clipPath>
 <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1328"/><stop offset="1" stop-color="#110c1b"/></linearGradient>
-<linearGradient id="stroke" x1="330" y1="0" x2="570" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a78bfa" stop-opacity=".35"/><stop offset="1" stop-color="#ff7a1a"/></linearGradient>
-<linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a1a" stop-opacity=".18"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></linearGradient>
-<linearGradient id="fadeX" x1="330" y1="0" x2="430" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
-<mask id="mx"><rect x="320" y="230" width="280" height="110" fill="url(#fadeX)"/></mask>
+<linearGradient id="stroke2" x1="458" y1="0" x2="510" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#ff7a1a"/></linearGradient>
+<linearGradient id="fadeB" x1="458" y1="0" x2="562" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="mb"><rect x="458" y="196" width="104" height="104" fill="url(#fadeB)"/></mask>
 <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="50"/></filter>
 <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
@@ -27,6 +24,8 @@ text{font-family:SG,"Segoe UI",system-ui,sans-serif}
 
   <rect x="40" y="36" width="64" height="64" rx="18" fill="#8b5cf6" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".3"/>
   <g transform="translate(56 52) scale(1.33)" fill="none" stroke="#c4b5fd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5.5" r="2.8"/><path d="M9 10.5h6"/><path d="M10.2 10.5 8.6 18"/><path d="M13.8 10.5 15.4 18"/><path d="M6.5 21h11l-1-3h-9z"/></g>
+  <circle class="pulse" cx="94" cy="46" r="4.5" fill="#ff7a1a"/>
+  <circle cx="94" cy="46" r="4.5" fill="#ff7a1a"/>
 
   <rect x="456" y="53" width="104" height="30" rx="15" fill="#ff7a1a" fill-opacity=".1" stroke="#ff7a1a" stroke-opacity=".32"/>
   <circle class="pulse" cx="473" cy="68" r="3.6" fill="#ff7a1a"/>
@@ -46,12 +45,12 @@ text{font-family:SG,"Segoe UI",system-ui,sans-serif}
     <text x="264" y="259.5" text-anchor="middle">JavaScript</text>
   </g>
 
-  <line x1="330" y1="290" x2="570" y2="290" stroke="#a78bfa" stroke-opacity=".3" stroke-dasharray="3 6" mask="url(#mx)"/>
-  <path class="area" mask="url(#mx)" d="M330 284 L356 278 L382 288 L408 272 L434 280 L460 266 L486 274 L516 306 L542 298 L570 302 L570 340 L330 340 Z" fill="url(#fill)"/>
-  <path class="line" d="M330 284 L356 278 L382 288 L408 272 L434 280 L460 266 L486 274 L516 306 L542 298 L570 302" fill="none" stroke="url(#stroke)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle class="pulse" cx="516" cy="306" r="5" fill="#ff7a1a"/>
-  <circle cx="516" cy="306" r="5" fill="#ff7a1a" filter="url(#glow)"/>
-  <text x="516" y="328" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffa45c" letter-spacing=".5">lance decisivo</text>
+  <g mask="url(#mb)"><rect x="458" y="196" width="26" height="26" fill="#ff7a1a" fill-opacity=".07"/><rect x="484" y="196" width="26" height="26" fill="#a78bfa" fill-opacity=".2"/><rect x="510" y="196" width="26" height="26" fill="#ff7a1a" fill-opacity=".07"/><rect x="536" y="196" width="26" height="26" fill="#a78bfa" fill-opacity=".2"/><rect x="458" y="222" width="26" height="26" fill="#a78bfa" fill-opacity=".2"/><rect x="484" y="222" width="26" height="26" fill="#ff7a1a" fill-opacity=".07"/><rect x="510" y="222" width="26" height="26" fill="#a78bfa" fill-opacity=".2"/><rect x="536" y="222" width="26" height="26" fill="#ff7a1a" fill-opacity=".07"/><rect x="458" y="248" width="26" height="26" fill="#ff7a1a" fill-opacity=".07"/><rect x="484" y="248" width="26" height="26" fill="#a78bfa" fill-opacity=".2"/><rect x="510" y="248" width="26" height="26" fill="#ff7a1a" fill-opacity=".07"/><rect x="536" y="248" width="26" height="26" fill="#a78bfa" fill-opacity=".2"/><rect x="458" y="274" width="26" height="26" fill="#a78bfa" fill-opacity=".2"/><rect x="484" y="274" width="26" height="26" fill="#ff7a1a" fill-opacity=".07"/><rect x="510" y="274" width="26" height="26" fill="#a78bfa" fill-opacity=".2"/><rect x="536" y="274" width="26" height="26" fill="#ff7a1a" fill-opacity=".07"/></g>
+  <rect x="458" y="274" width="26" height="26" fill="#8b5cf6" fill-opacity=".35"/>
+  <path class="move" d="M471.0 287.0 L471.0 235.0 L497.0 235.0" fill="none" stroke="url(#stroke2)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect class="pulse" x="490" y="228" width="14" height="14" rx="3" fill="#ff7a1a"/>
+  <rect x="490" y="228" width="14" height="14" rx="3" fill="#ff7a1a" filter="url(#glow)"/>
+  <text x="510" y="320" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffa45c" letter-spacing=".5">melhor lance</text>
 
   <text x="40" y="308" font-size="16" font-weight="700" fill="#ffa45c">Conhecer o Lance a Lance →</text>
 </g>
