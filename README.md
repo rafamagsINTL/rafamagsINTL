@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://rafamagsintl.github.io"><img alt="Site magaRAW" src="https://img.shields.io/badge/Site%20magaRAW-ff7a1a?style=for-the-badge"></a>
+  <a href="https://www.youtube.com/@maga_raw" target="_blank"><img alt="YouTube @maga_raw" src="https://img.shields.io/badge/YouTube-1a1226?style=for-the-badge&logo=youtube&logoColor=ff3b3b"></a>
   <a href="https://www.linkedin.com/in/rafa-magalhães-57591b34a" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-8b5cf6?style=for-the-badge"></a>
   <a href="https://github.com/rafamagsINTL?tab=followers"><img alt="Seguidores" src="https://img.shields.io/github/followers/rafamagsINTL?style=for-the-badge&logo=github&label=Seguidores&labelColor=1a1226&color=8b5cf6"></a>
 </p>
@@ -43,9 +44,5 @@ Na **[magaRAW](https://rafamagsintl.github.io)**, meu estúdio de soluções, tr
 | [**java-codes**](https://github.com/rafamagsINTL/java-codes) | Programação orientada a objetos com Java |
 | [**ProjetoLabBD**](https://github.com/rafamagsINTL/ProjetoLabBD) | Projeto do laboratório de banco de dados |
 | [**html-css**](https://github.com/rafamagsINTL/html-css) | Estudos de HTML e CSS |
-
-### ✦ Atividade
-
-<img src="./assets/activity.svg" width="100%" alt="Gráfico de contribuições no GitHub, no visual magaRAW.">
 
 <a href="https://rafamagsintl.github.io"><img src="./assets/footer.svg" width="100%" alt="magaRAW"></a>
