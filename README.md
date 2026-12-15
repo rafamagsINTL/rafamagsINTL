@@ -1,4 +1,4 @@
-<a href="https://rafamagsintl.github.io"><img src="./assets/header.svg" width="100%" alt="Rafael Magalhães · magaRAW · Do bruto ao refinado."></a>
+<a href="https://rafamagsintl.github.io"><img src="./assets/header.svg" width="100%" alt="Rafael Magalhães · magaRAW · Feito para problemas reais. E para rodar sozinho."></a>
 
 <p align="center">
   <a href="https://rafamagsintl.github.io"><img alt="Site magaRAW" src="https://img.shields.io/badge/Site%20magaRAW-ff7a1a?style=for-the-badge"></a>
@@ -11,7 +11,7 @@
 
 Estudante de **Engenharia de Computação** no **Inatel**, onde também trabalho. Uso o GitHub como portfólio e registro dos meus projetos.
 
-Na **[magaRAW](https://rafamagsintl.github.io)**, meu estúdio de soluções, transformo problemas do dia a dia em ferramentas simples, bem acabadas e que trabalham sozinhas.
+Na **[magaRAW](https://rafamagsintl.github.io)** eu construo pequenas ferramentas para o meu dia a dia, como sincronizar arquivos, caçar promoção e analisar partidas de xadrez, e deixo cada uma pronta para rodar sozinha.
 
 ### ✦ Tecnologias
 
