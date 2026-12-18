@@ -9,4 +9,4 @@ reúno os que deram certo na **[magaRAW](https://rafamagsintl.github.io)**.
 
 Trabalho mais com Python e JavaScript, no Windows e no Linux. Da faculdade, também Java e C++.
 
-[Site](https://rafamagsintl.github.io) · [LinkedIn](https://www.linkedin.com/in/rafa-magalh%C3%A3es-57591b34a) · [YouTube](https://www.youtube.com/@maga_raw)
+[Site](https://rafamagsintl.github.io) · [LinkedIn](https://www.linkedin.com/in/rafael-magalhaes8/) · [YouTube](https://www.youtube.com/@maga_raw)
